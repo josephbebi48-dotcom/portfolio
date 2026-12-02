@@ -1,0 +1,37 @@
+export const fr = {
+  code: 'fr',
+  label: 'Français',
+  nav: {
+    home: 'Accueil',
+    about: 'À propos',
+    skills: 'Compétences',
+    services: 'Services',
+    projects: 'Projets',
+    experience: 'Parcours',
+    lab: 'Labo',
+    contact: 'Contact',
+  },
+  cta: {
+    viewProjects: 'Découvrir mes projets',
+    contact: 'Me contacter',
+    letsTalk: 'Discutons',
+    viewProject: 'Voir le projet',
+    viewCode: 'Code source',
+    backToTop: 'Haut de page',
+    send: 'Envoyer le message',
+    sending: 'Envoi en cours…',
+    scroll: 'Défiler pour explorer',
+    filterAll: 'Tous les projets',
+  },
+  common: {
+    available: 'Disponible pour de nouveaux projets',
+    demoNote:
+      'Projets de démonstration — contenus fictifs, facilement remplaçables dans src/data/projects.ts.',
+    soon: 'Bientôt disponible',
+    openExternal: 'Ouvrir dans un nouvel onglet',
+    email: 'E-mail',
+    location: 'Localisation',
+    rights: 'Tous droits réservés.',
+    builtWith: 'Conçu & développé avec React, Three.js et beaucoup de café.',
+  },
+};

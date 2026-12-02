@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+server/data
+dist
+.DS_Store

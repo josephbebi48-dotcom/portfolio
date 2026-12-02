@@ -2,8 +2,6 @@
 
 Portfolio immersif de **Joseph Bebi**, développeur web, développeur d’applications et administrateur de bases de données.
 
-> Ce projet est autonome et vit dans `atelier-lukala/portfolio/`. Il ne modifie pas l’application Atelier Lukala située à la racine du dépôt.
-
 ## Stack
 
 - **React 18 + TypeScript + Vite**
@@ -115,7 +113,7 @@ Le projet est prêt pour Vercel :
 - `api/health.js` : endpoint de santé `/api/health`.
 - Le serveur `server/index.js` reste utilisé uniquement en local (`npm run server`).
 
-Si vous importez le dépôt racine `atelier-lukala`, définissez **Root Directory** sur `portfolio` dans Vercel. Sinon, le build échouera car le `package.json` n’est pas à la racine.
+Le `package.json` se trouve à la racine de ce dépôt Portfolio : dans Vercel, laissez **Root Directory** vide (racine du dépôt), sans sélectionner de sous-dossier.
 
 Dans **Vercel → Project → Settings → Environment Variables**, ajoutez :
 
@@ -191,9 +189,3 @@ Vérifiez avant publication :
 2. Liens des projets et dates du parcours.
 3. Domaine dans les fichiers SEO.
 4. API de contact déployée et testée.
-#   P o r t f o l i o  
- #   m o n - p o r t f o l i o  
- #   p o r t f o l i o  
- #   p o r t f o l i o  
- #   p o r t f o l i o  
- 
